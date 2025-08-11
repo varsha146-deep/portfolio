@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"Roboto condensed",sans-serif;
+}
+.main{
+    background-image:url('./grey.png');
+      width: 100%;
+    background-size: cover;
+    background-position:center;
+    height: 500px;
+    
+}
+.hoov{
+    padding: 10px;
+    color: rgb(169, 169, 169);
+
+}
+
+.logo{
+    width: 150px;
+    height: 60px;
+}
+header{
+    position: sticky;
+    top:0;
+    z-index: 1;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+    margin: auto;
+    height: 50px;
+   
+}
+
+ul li{
+    display: inline-block;
+    list-style:none;
+    margin: 5px;
+    margin-right: 50px;
+
+}
+ul li a{
+    text-decoration: none;
+    font-weight: bold;
+     color: black;
+}
+ul li a:hover{
+    color:darkseagreen;
+
+}
+.info{
+    margin-top: 15%;
+   margin-left: 8%;
+}
+.info span{
+    color: darkolivegreen;
+    font-size: 30px;
+}
+pre{
+    text-decoration: underline;
+    margin: 5px;
+}
+.image{
+    width: 40%;
+    height: 60%;
+    position: absolute;
+    bottom: 25%;
+    right: 6%;
+}
+
+.image img{
+    position: absolute;
+    height: 100%;
+    left: 40%;
+    transform: translate(-55%);
+    transition:left 2s ;
+    bottom: 0;
+}
+.image:hover .prsn{
+    left: 55%;
+
+}
+.hhh{
+    width: 20%;
+    height: 8%;
+    right:3% ;
+    
+}
+.hhv{
+    padding: 10px;
+    width: 38%;
+    height: 8%;
+    right:3% ;
+    
+}
+.hho{
+    padding: 30px;
+     width: 39%;
+    height: 8%;
+    right:3% ;
+    
+
+}
+.hc{
+    
+    text-align: center;
+    background-color:darkolivegreen;
+    color: black;
+    margin: 5px;
+    text-shadow: 0cqmin;
+
+}
+
+.h2{
+    text-align: center;
+    background-color:rgb(140, 161, 161);
+    color:black;
+    margin: 5px;
+}
+.box{
+  display: inline-block;
+  justify-content: space-between;
+    
+}
+.box img{
+    width: 170px;
+    margin-left: 30px;
+    padding: 5px;
+    
+}
+
+.box img:hover{
+    scroll-padding:1.05;
+    border: 2px ridge blue;
+}
+.row{
+    display: flex;
+    margin: 5px;
+}
+
+.col:hover{
+    background-position: bottom ;
+
+}
+.col img{
+    width: 200px;
+}
+.col h4{
+    margin: 10px;
+    text-align: center;
+    text-decoration: underline;
+    font-size: 20px;
+    color: cadetblue;
+    cursor: pointer;
+
+}
+.col p{
+    text-align: justify;
+    padding: 6px;
+}
+form{
+    width: 500px;
+    margin-left: 500px;
+    
+}
+.input{
+    width:100%;
+    margin: 10px;
+
+}
+button{
+    background-color: black;
+    color: aliceblue;
+    padding: 5px;
+    width: 100%;
+    cursor:pointer
+}
+.cv{
+    background-color: green;
+    color: aliceblue;
+    width: 200px;
+    border-radius: 30%;
+    text-decoration: none;
+    padding: 5px;
+}
+footer{
+    background-color:black(238, 203, 170);
+    width: 100%;
+    height: 300px;
+}
+footer h1{
+    text-align: center;
+    color:orange;
+}
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+}
+.footer h4{
+   font-size: larger; 
+   color:rgb(158, 163, 240);
+}
+.footer p{
+    color:black
+}
+.ion{
+    text-shadow: brown;
+    color:rgb(97, 36, 56);
+    text-align: center;
+
+
+}
+.mia{
+    width: 50%;
+    height: 8%;
+    right: 2%;
+}
+.ion span{
+    font-size:24px;
+
+}
+.loi{
+    background-color: rgb(140, 161, 161);
+    background-size: cover;
+
+}
